@@ -19,7 +19,7 @@
 
 ## <h2>📚 Formação</h2>
 
-<img src="https://img.shields.io/badge/DS-%2B1200H-red">
+<img src="https://img.shields.io/badge/DS-1200H-red">
 <img src="https://img.shields.io/badge/ServiceNow-32H-brightgreen">
 
 - Analista e Desenvolvedor de Sistemas (SENAI | 1200h)
