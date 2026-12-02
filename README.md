@@ -41,8 +41,7 @@
  
 <img src="https://raw.githubusercontent.com/Nicolas-56m/Nicolas-56m/output/github-snake-dark.svg">
 
-- ☄️ Asteroids Auto
-- Trabalho/Github
+- Trabalhos no GitHub
 
 ## Embaixo tenho os meus repositórios de Projetos de códigos feitos por mim (ainda estou editando...).
 
