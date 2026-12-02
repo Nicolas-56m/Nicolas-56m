@@ -6,12 +6,10 @@
 # Olá, sou o Nicolas, bem vindo ao meu perfil! 
 ## Aqui falo sobre os meus conhecimentos 👇🏼
 
-### 🎓 Estudante de Desenvolvimento de Sistemas
+### 🎓 Estudante de na área de TI 
 
 <img src="https://img.shields.io/badge/DS (SENAI)-1200h-red">
 <img src="https://img.shields.io/badge/ServiceNow (SENAI)-32H-brightgreen">
-<img src="https://img.shields.io/badge/Banco%20de%20Dados (DS)-blue">
-<img src="https://img.shields.io/badge/Sistemas%20Operacionais (DS)-orange">
 
 </div>
 
@@ -27,8 +25,8 @@
   
 ## <h2>💻 Conhecimentos</h2>
 
-<img src="https://img.shields.io/badge/(DS)Banco%20de%20Dados-blue">
-<img src="https://img.shields.io/badge/(DS)Sistemas%20Operacionais-orange">
+<img src="https://img.shields.io/badge/Banco%20de%20Dados (DS)-blue">
+<img src="https://img.shields.io/badge/Sistemas%20Operacionais (DS)-orange">
 
 - Banco de Dados
 - Sistemas Operacionais
