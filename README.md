@@ -8,7 +8,7 @@
 
 ### 🎓 Estudante de Desenvolvimento de Sistemas
 
-<img src="https://img.shields.io/badge/SENAI(DS)-%2B1200h-red">
+<img src="https://img.shields.io/badge/DS(SENAI)-%2B1200h-red">
 <img src="https://img.shields.io/badge/ServiceNow-32H-brightgreen">
 <img src="https://img.shields.io/badge/(DS)Banco%20de%20Dados-blue">
 <img src="https://img.shields.io/badge/(DS)Sistemas%20Operacionais-orange">
@@ -19,7 +19,7 @@
 
 ## <h2>📚 Formação</h2>
 
-<img src="https://img.shields.io/badge/SENAI-%2B1200h-red">
+<img src="https://img.shields.io/badge/DS-%2B1200h-red">
 <img src="https://img.shields.io/badge/ServiceNow-SENAI-brightgreen">
 
 - Analista e Desenvolvedor de Sistemas (SENAI | +1200h)
