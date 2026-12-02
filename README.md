@@ -20,7 +20,7 @@
 
 <img src="https://img.shields.io/badge/DS-1200H-red">
 <img src="https://img.shields.io/badge/ServiceNow-32H-brightgreen">
-<img src="https://img.shields.io/badge/Excel Básico (SENAI)-32H-brightgreen">
+<img src="https://img.shields.io/badge/Excel Básico-32H-brightgreen">
 
 - Analista e Desenvolvedor de Sistemas (SENAI | 1200h)
 - Plataforma ServiceNow University (SENAI | 32h)
